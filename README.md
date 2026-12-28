@@ -109,7 +109,6 @@ Thêm các file trong `sim/` vào Simulation Sources. Chọn testbench cần ki�
 | Nhập vượt tám chữ số | OVERFLOW |
 | Esc | Xóa biểu thức/trạng thái lỗi |
 
-Lưu ý: Nội dung chữ của các thông báo phụ thuộc vào mẫu ký tự trong `font_rom.vhd`. Sau khi cập nhật ROM, cần tạo lại bitstream và kiểm tra lại trên kit.
 
 ## Minh chứng và tài liệu
 **VIDEO DEMO XEM TẠI LINK NÀY
