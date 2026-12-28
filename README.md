@@ -112,6 +112,7 @@ Thêm các file trong `sim/` vào Simulation Sources. Chọn testbench cần ki�
 Lưu ý: Nội dung chữ của các thông báo phụ thuộc vào mẫu ký tự trong `font_rom.vhd`. Sau khi cập nhật ROM, cần tạo lại bitstream và kiểm tra lại trên kit.
 
 ## Minh chứng và tài liệu
+**VIDEO DEMO XEM TẠI LINK NÀY
 `https://drive.google.com/drive/folders/1LYFd3Qfsglk6-Sr_3Q-DDGXYICeg9lxw?usp=sharing
 
 
