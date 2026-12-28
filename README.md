@@ -112,13 +112,8 @@ Thêm các file trong `sim/` vào Simulation Sources. Chọn testbench cần ki�
 Lưu ý: Nội dung chữ của các thông báo phụ thuộc vào mẫu ký tự trong `font_rom.vhd`. Sau khi cập nhật ROM, cần tạo lại bitstream và kiểm tra lại trên kit.
 
 ## Minh chứng và tài liệu
+`https://drive.google.com/drive/folders/1LYFd3Qfsglk6-Sr_3Q-DDGXYICeg9lxw?usp=sharing
 
-- [Release v1.0 – Video demo và gói project](https://github.com/ash1koshi/TTCS2_PS2_Calculator/releases/tag/v1.0)
-  - `ps2.1.MOV`, `ps2.2.MOV`, `ps2.3.MOV`
-  - `PS2_Calculator.hw.zip`
-- [Báo cáo TTCS2 (PDF)](report/TTCS2_DT070129_Rut_gon.pdf)
-
-**Lưu ý:** Để tải mã nguồn cập nhật, sử dụng **Code → Download ZIP** trên nhánh `main`. Hai mục Source code tự sinh của Release v1.0 tương ứng với tag cũ, không chứa commit bổ sung mã nguồn sau khi phát hành.
 
 ## Tài liệu tham khảo
 
